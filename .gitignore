@@ -1,0 +1,11 @@
+target/
+.flattened-pom.xml
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.factorypath

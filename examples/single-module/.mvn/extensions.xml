@@ -1,0 +1,7 @@
+<extensions>
+  <extension>
+    <groupId>io.github.niki1337.securebuild</groupId>
+    <artifactId>secure-maven-extension</artifactId>
+    <version>0.1.0</version>
+  </extension>
+</extensions>

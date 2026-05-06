@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>io.github.niki1337.securebuild.examples</groupId>
+  <artifactId>secure-build-maven-multi-module-example</artifactId>
+  <version>0.1.0</version>
+  <packaging>pom</packaging>
+
+  <name>Secure Build Maven Multi Module Example</name>
+
+  <modules>
+    <module>api</module>
+    <module>service</module>
+  </modules>
+
+  <properties>
+    <maven.compiler.release>17</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <secure.serviceName>secure-build-maven-multi-module-example</secure.serviceName>
+    <sonar.projectKey>secure-build-maven-multi-module-example</sonar.projectKey>
+    <sonar.projectName>Secure Build Maven Multi Module Example</sonar.projectName>
+    <sonar.baselineBranch>main</sonar.baselineBranch>
+    <secure.includedModules>api,service</secure.includedModules>
+  </properties>
+</project>

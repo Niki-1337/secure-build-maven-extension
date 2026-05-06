@@ -1,0 +1,16 @@
+stages:
+  - test
+
+variables:
+  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+
+build:
+  image: eclipse-temurin:17-jdk
+  stage: test
+  script:
+    - chmod +x mvnw
+    - ./mvnw clean package
+  cache:
+    key: maven
+    paths:
+      - .m2/repository/
